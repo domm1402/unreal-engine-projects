@@ -1,0 +1,10 @@
+newmtl Obsidian
+Ka 0.018 0.014 0.025
+Kd 0.035 0.028 0.045
+Ks 0.35 0.32 0.4
+Ns 90
+newmtl ObsidianTrim
+Ka 0.025 0.018 0.03
+Kd 0.07 0.045 0.075
+Ks 0.45 0.36 0.3
+Ns 110
