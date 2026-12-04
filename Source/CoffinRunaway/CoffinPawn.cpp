@@ -114,7 +114,7 @@ void ACoffinPawn::SetLidClosed(bool bClosed)
 void ACoffinPawn::UpdateLidVisual(float DeltaSeconds)
 {
     LidAngle = FMath::FInterpTo(LidAngle, TargetLidAngle, DeltaSeconds, 7.f);
-    if (CoffinLid) CoffinLid->SetRelativeRotation(FRotator(0.f, LidAngle, 0.f));
+    if (CoffinLid) CoffinLid->SetRelativeRotation(FRotator(LidAngle, 0.f, 0.f));
 }
 void ACoffinPawn::RestartRun()
 {
