@@ -1,0 +1,9 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Games",
+  "Description": "Coffin Runaway - low-poly gothic arcade physics prototype",
+  "Modules": [
+    { "Name": "CoffinRunaway", "Type": "Runtime", "LoadingPhase": "Default" }
+  ]
+}
